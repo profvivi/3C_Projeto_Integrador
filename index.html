@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Integrador</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <!-- Links de salto: essencial para leitores de tela e navegação por teclado -->
+    <a href="#conteudo-principal" class="links-salto">Pular para o conteúdo principal</a>
+
+    <header class="cabecalho-principal">
+        <div class="container">
+            
+            <!-- Barra de Acessibilidade (Fica no topo absoluto) -->
+            <div class="barra-acessibilidade" role="toolbar" aria-label="Ferramentas de acessibilidade">
+                <div class="controles-fonte">
+                    <button id="btn-diminuir" aria-label="Diminuir tamanho do texto">A-</button>
+                    <button id="btn-normal" aria-label="Restaurar tamanho do texto padrão">A</button>
+                    <button id="btn-aumentar" aria-label="Aumentar tamanho do texto">A+</button>
+                </div>
+                <button id="btn-contraste" aria-label="Alternar alto contraste">🌓 Alto Contraste</button>
+            </div>
+
+            <!-- Identificação / Logotipo -->
+            <div class="logo">
+                <a href="#" aria-label="Projeto Integrador">
+                    <span aria-hidden="true">🔹</span> Projeto Integrador - VillaNueva
+                </a>
+            </div>
+
+            <!-- Botão do menu responsivo (Apenas para telas pequenas) -->
+            <button class="menu-toggle" aria-expanded="false" aria-controls="menu-navegacao" aria-label="Abrir menu de navegação">
+                <span class="icone-menu" aria-hidden="true">≡</span>
+            </button>
+
+           <!-- Menu de navegação principal -->
+<nav id="menu-navegacao" class="menu-nav" aria-label="Menu principal">
+    <ul>
+        <li><a href="#secao-introducao" aria-current="page">Início</a></li>
+        <li><a href="#ancora-integracao">Integração</a></li> <!-- DEVE SER IGUAL AO ID DO H2 -->
+        <li><a href="#coluna-projetos">Links Projetos</a></li>
+        <li><a href="#secao-galeria">Galeria</a></li>
+    </ul>
+</nav>
+
+        </div>
+    </header>
+       
+    <!-- Card Único de Introdução Geral -->
+    <section id="secao-introducao" class="card-introducao-geral" aria-labelledby="titulo-introducao">
+        <h2 id="titulo-introducao">Sobre o Projeto Integrador</h2>
+        <p>
+            Bem-vindo ao nosso portal centralizador de projetos! Esta plataforma reúne as produções autorais 
+            desenvolvidas pelas equipes de estudantes no 2º Trimestre, integrando de forma prática e colaborativa 
+            os conhecimentos do nosso Caderno Pedagógico. Aqui, a tecnologia deixa de ser apenas linhas de código 
+            e se transforma em um instrumento real de <strong>inclusão social</strong> e <strong>empatia</strong>.
+        </p>
+        <p>
+            As atividades têm como foco a criação de soluções digitais que
+            promovam a acessibilidade para pessoas com baixa visão ou cegueira,
+            demonstrando como a tecnologia pode contribuir para ampliar a inclusão e a
+            autonomia em diferentes contextos. O objetivo é estimular a reflexão crítica e
+            a aplicação prática de conhecimentos, visando ao desenvolvimento de
+            ambientes digitais mais acessíveis e inclusivos.
+        </p>
+    </section>
+
+    <!-- Título da Grade Setorial com o ID correto para a âncora -->
+    <div id="ancora-integracao"></div>
+<!-- Título da Grade Setorial com o ID correto inserido direto na tag -->
+
+<h2 id="titulo-galeria" class="titulo-grade-projetos"> O Que Você Vai Encontrar Nos Projetos:</h2>
+   
+    <!-- Grade de Cards Interativos -->
+    <div class="grade-cards-projeto">
+        
+        <!-- Card 1 -->
+        <article class="card-projeto">
+            <h3>Programação Acessível</h3>
+            <p>Sites estruturados com HTML5 semântico e comandos dinâmicos de acessibilidade (ajuste de fonte e alto contraste) para garantir autonomia a pessoas com baixa visão.</p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card-projeto">
+            <h3>Combate à Desinformação</h3>
+            <p>Seções dedicadas a desmistificar boatos e fake news sobre óptica e saúde visual, promovendo orientações baseadas em evidências científicas.</p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card-projeto">
+            <h3>Portfólio Interdisciplinar</h3>
+            <p>A integração real entre a Tecnociência(estudos sobre a óptica do olho humano e o comportamento da luz) e a Robótica (códigos, diagramas e protótipos de automação assistiva desenvolvidos no Tinkercad).</p>
+        </article>
+
+    </div>
+
+    <!-- Banner de Encerramento com chamada de ação -->
+    <p class="texto-chamada-links">
+        Navegue pelos links abaixo, teste as ferramentas de acessibilidade criadas pelos estudantes e conheça o resultado dessa jornada
+        de aprendizado!
+    </p>
+   
+<main class="conteudo-principal">
+    <div class="container-duas-colunas">
+        
+        <!-- Coluna Menor: Links dos Alunos -->
+        <section id="coluna-projetos" class="coluna-links" aria-labelledby="titulo-links">
+            <h2 id="titulo-links">Links dos Projetos</h2>
+            <h3>2º Trimestre</h3>
+            <ul class="lista-links-alunos">
+                <li><a href="https://projeto-integrador-ochre.vercel.app/" target="_blank">Projeto 01 -Acessibilidade Digital & Ciência</a></li>
+                <li><a href="https://ennzorodrigues.github.io/Projeto-Integrador-2-Trimestre/" target="_blank">Projeto 02 -Integração e Comunicação</a></li>
+                <li><a href="https://joaopedrosartorelosantos.github.io/Projeto_Integrador/" target="_blank">Projeto 03 -Ótica e Luz em Nossas Vidas </a></li>
+                <li><a href="https://projeto-integrador-teal-phi.vercel.app/" target="_blank">Projeto 04 -Portal Inclusivo de Estudos</a></li>
+                <li><a href="https://projeto-integrador-nine-ashen.vercel.app/" target="_blank">Projeto 05 - Ciência, Tecnologia e Acessibilidade</a></li>
+                <li><a href="https://projeto-integrador-khaki-xi.vercel.app/" target="_blank">Projeto 06 -Robótica,Tecnociência e Informação</a></li>
+                <li><a href="https://yolandayepez.github.io/Projeto_Integrador/" target="_blank">Projeto 07 -Descobrindo a Luz</a></li>
+                <li><a href="https://projeto-integrador-oasisdaluz.vercel.app/" target="_blank">Projeto 08 -Oásis da luz</a></li>
+                <li><a href="https://norkisreyes.github.io/Integrador-projeto/" target="_blank">Projeto 09 -Site Acessível</a></li>
+                <li><a href="https://valandabaptiste-coder.github.io/Projeto-Integrador/" target="_blank">Projeto 10 - Óptica, Robótica & Tecnociência</a></li>
+            
+            <h3>3º Trimestre</h3>
+            
+                <li><a href="https://projetointegrador3tri.vercel.app/#programacao" target="_blank">Projeto 01 -Acessibilidade para a Qualidade de Vida</a></li>
+                <li><a href="https://3-trimestre-henna.vercel.app/" target="_blank">Projeto 02 -Tecnologia & Acessibilidade</a></li>
+                <li><a href="https://mahnandes3004.github.io/PROJETOINTEGRADOR-3TRI/" target="_blank">Projeto 03 - Ciência, Tecnologia e Inclusão</a></li>
+                <li><a href="https://rafael-faustino.github.io/Projeto_Integrador/" target="_blank">Projeto 04 -Um Novo Dia - Enxergue Além</a></li>
+                <li><a href="https://sophyye.github.io/projeto-integrador-terceiro-tri/" target="_blank">Projeto 05 -Tecnologia que Aproxima, inclui e transforma</a></li>
+                <li><a href="https://millansejose.github.io/Integracao/" target="_blank">Projeto 06 -Programar é Transformar Ideias em Realidade</a></li>
+                <li><a href="https://yolandayepez.github.io/projeto-integrador-2/" target="_blank">Projeto 07 -Tecnologia Assistiva, Inclusão Digital e Qualidade de Vida</a></li>
+                <li><a href="https://santos04387.github.io/Projeto_integrador_3trimestre/" target="_blank">Projeto 08 -Um Espaço Minimalista</a></li>
+                
+            </ul>
+        </section>
+
+        <!-- Coluna Maior: Foto da Escola (ID na Section) -->
+        <section id="secao-escola" class="coluna-foto" aria-labelledby="titulo-foto">
+            <h2 id="titulo-foto" class="sr-only">Nossa Escola</h2>
+            <figure class="molde-foto">
+                <img src="img/escola.jpeg" alt="Fotografia da fachada principal da escola com os alunos reunidos na entrada.">
+                <!-- A legenda está aqui e vai aparecer sempre -->
+                <figcaption>Projeto de Integração - Nossa Escola</figcaption>
+            </figure>
+        </section>
+    </div>
+
+    <section id="secao-galeria">
+        
+        <h2 id="titulo-galeria" class="titulo-grade-projetos">Galeria de Imagens</h2>
+        
+        <!-- Contêiner para organizar os artigos em grade -->
+        <div class="grade-imagens-links">
+            
+            <!-- Artigo 1 -->
+            <article class="card-artigo">
+              <div class="capa-container">
+                <img src="imagem1.png" alt="Imagem 1" class="capa-img">
+              </div>
+              
+            </article>
+            <br><br>
+
+            <!-- Artigo 2 -->
+            <article class="card-artigo">
+              <div class="capa-container">
+                <img src="imagem2.png" alt="Imagem 2" class="capa-img">
+              </div>
+              
+            </article>
+ <br><br>
+            <!-- Artigo 3 -->
+            <article class="card-artigo">
+              <div class="capa-container">
+                <img src="imagem3.png" alt="Imagem 3" class="capa-img">
+              </div>
+              
+            </article>
+ <br><br>
+            <!-- Artigo 4 -->
+            <article class="card-artigo">
+              <div class="capa-container">
+                <img src="imagem4.png" alt="Imagem 4" class="capa-img">
+              </div>
+              
+            </article>
+ <br><br>
+            <!-- Artigo 5 -->
+            <article class="card-artigo">
+              <div class="capa-container">
+                <img src="imagem5.png" alt="Imagem 5" class="capa-img">
+              </div>
+              
+            </article>
+            
+        </div>
+    </section>
+    
+</main>
+
+<footer class="rodape-linha-unica">
+    <p>Projeto integrador - Inteligência Artificial e tecnologia | Rolândia, 2026.</p>
+     <p>Colégio VillaNueva - 2ºC</p>
+</footer>
+    <script src="main.js"></script>
+</body>
+</html>
